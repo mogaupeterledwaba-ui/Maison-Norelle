@@ -1,0 +1,5 @@
+slug,name,bed_type,max_guests,size_sqm,price_zar_per_night
+suite-one,Suite One,King,2,42,2400
+suite-two,Suite Two,Queen,2,38,2100
+executive,Executive Suite,King,2,48,2800
+presidential,Presidential Suite,Super King,2,62,3200

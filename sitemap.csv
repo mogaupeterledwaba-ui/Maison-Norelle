@@ -1,0 +1,9 @@
+path,title,priority,changefreq
+/,Home,1.0,weekly
+/about,About,0.7,monthly
+/accommodation,Accommodation,0.9,weekly
+/gallery,Gallery,0.7,monthly
+/experiences,Experiences,0.6,monthly
+/nearby,Nearby,0.5,monthly
+/contact,Contact,0.6,monthly
+/book,Book,0.9,weekly
